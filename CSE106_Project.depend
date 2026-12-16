@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1797431192 source:c:\users\user\downloads\cse106_codeblocks_ready\cse106_codeblocks_project\cse106_deliverables\graphtheory.c
+	"graphTheory.h"
+	<stdio.h>
+	<stdlib.h>
+
+1797431192 c:\users\user\downloads\cse106_codeblocks_ready\cse106_codeblocks_project\cse106_deliverables\graphtheory.h
+
+1797431192 source:c:\users\user\downloads\cse106_codeblocks_ready\cse106_codeblocks_project\cse106_deliverables\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"numberTheory.h"
+	"graphTheory.h"
+
+1797431192 c:\users\user\downloads\cse106_codeblocks_ready\cse106_codeblocks_project\cse106_deliverables\numbertheory.h
+	<stdbool.h>
+
+1797431192 source:c:\users\user\downloads\cse106_codeblocks_ready\cse106_codeblocks_project\cse106_deliverables\numbertheory.c
+	"numberTheory.h"
+

@@ -1,0 +1,16 @@
+CODE::BLOCKS SETUP
+
+1. Extract the ZIP file.
+2. Open the CSE106_Deliverables folder.
+3. Double-click CSE106_Project.cbp (or open it from File > Open).
+4. Select the Debug target.
+5. Choose Build > Build and Run (or press F9).
+
+IMPORTANT:
+- Keep main.c, numberTheory.c, graphTheory.c, numberTheory.h and graphTheory.h
+  together in the same folder.
+- Do not open/run only main.c. Open the .cbp project file so all source files
+  are compiled and linked together.
+- Before submitting, replace [YOUR NAME], [YOUR ID], and [YOUR SECTION]
+  in main.c with your own details.
+- The program prints random graph examples, so graph output may differ each run.
